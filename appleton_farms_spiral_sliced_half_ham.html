@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html>
+<head><title>Aldi Price Map - APPLETON FARMS Spiral Sliced Half Ham</title>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" /><meta name="description" content="How much do APPLETON FARMS Spiral Sliced Half Ham cost at Aldi?">
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d1aa9aff879783b9bbde6f3e0f196c3f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    
+                    <style>
+                        .foliumtooltip {
+                            font-size: 18px;
+                        }
+                       .foliumtooltip table{
+                            margin: auto;
+                        }
+                        .foliumtooltip tr{
+                            text-align: left;
+                        }
+                        .foliumtooltip th{
+                            padding: 2px; padding-right: 8px;
+                        }
+                    </style>
+            
+    
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+    <script>$( function() {
+        $( ".maplegend" ).draggable({
+            start: function (event, ui) {
+                $(this).css({
+                    right: "auto",
+                    top: "auto",
+                    bottom: "auto"
+                });
+            }
+        });
+    });
+    </script>
+    <style type='text/css'>
+      .maplegend {
+        position: absolute;
+        z-index:9999;
+        background-color: rgba(255, 255, 255, .8);
+        border-radius: 5px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        padding: 10px;
+        font: 12px/14px Arial, Helvetica, sans-serif;
+        right: 10px;
+        bottom: 20px;
+      }
+      .maplegend .legend-title {
+        text-align: left;
+        margin-bottom: 5px;
+        font-weight: bold;
+        }
+      .maplegend .legend-scale ul {
+        margin: 0;
+        margin-bottom: 0px;
+        padding: 0;
+        float: left;
+        list-style: none;
+        }
+      .maplegend .legend-scale ul li {
+        list-style: none;
+        margin-left: 0;
+        line-height: 16px;
+        margin-bottom: 2px;
+        }
+      .maplegend ul.legend-labels li span {
+        display: block;
+        float: left;
+        height: 14px;
+        width: 14px;
+        margin-right: 5px;
+        margin-left: 0;
+        border: 0px solid #ccc;
+        }
+      .maplegend .legend-source {
+        color: #777;
+        clear: both;
+        }
+      .maplegend a {
+        color: #777;
+        }
+    </style>
+    
+
+    <style>
+                            .header {
+                                
+                                width: 100%;
+                                padding-top: 10px;
+                                padding-bottom: 10px;
+                                font-size: 18px;
+                                font-weight: 800;
+                                background-color: #001f78;
+                                color: #FFF;
+                                padding-left: 20px;
+                            }
+                            .footer{
+                                width: 100%;
+                                padding-top: 10px;
+                                padding-bottom: 10px;
+                                padding-left: 20px;
+                                padding-right: 10px;
+                                background-color: #001f78;
+                                color: #FFF;
+                            }
+                            .banner {
+                                padding-top: 20px;
+                                padding-bottom: 15px;
+                                padding-left: 20px;
+                                padding-right: 10px;
+                                text-align: center;
+                                font-size: 18px;
+                                font-weight: 600;
+                                
+                                background-color: #ffbf45;
+                            }
+
+                            .header option {
+                                font-weight: 800;
+                            }
+                            .header select {
+                                font-weight: 800; 
+                                max-width: 250px;                            
+                            }
+                            .header .main {                            
+                                float: left;
+                            }
+                            .header .sub {
+                                font-size: 14px;
+                                font-weight: 600;
+                                color: 	#ffbf45;
+                                float: right;
+                                padding-top: 10px;
+                                padding-right: 20px;
+                            }
+                            .header a, .footer a {
+                                color: 	#ffbf45;
+                            }
+                        </style>
+    </head>
+<body>
+    
+    
+    <div id='maplegend Price' class='maplegend'>
+        <div class='legend-title'>Price</div>
+        <div class='legend-scale'>
+            <ul class='legend-labels'>
+                <li><span style='background:#006400'></span>2.19</li>
+                <li><span style='background:#b22222'></span>219.00</li>
+            </ul>
+        </div>
+    </div>
+    
+    
+            
+    <div class="header">
+                    <div class="main">How much do &nbsp;<select name="products" id="products" onchange="countryHandler(this.value)">
+                            
+                <option value="appleton_farms_spiral_sliced_half_ham" selected>APPLETON FARMS Spiral Sliced Half Ham</option>
+
+                
+                <option value="appleton_farms_thick-cut_bacon">APPLETON FARMS Thick-Cut Bacon</option>
+
+                
+                <option value="baby_bella_mushrooms">Baby Bella Mushrooms</option>
+
+                
+                <option value="bite-size_medley_potatoes">Bite-Size Medley Potatoes</option>
+
+                
+                <option value="dynamic_duo_potatoes">Dynamic Duo Potatoes</option>
+
+                
+                <option value="friendly_farms_whipped_dairy_topping">FRIENDLY FARMS Whipped Dairy Topping</option>
+
+                
+                <option value="great_gherkins_kosher_baby_dill_pickles">GREAT GHERKINS Kosher Baby Dill Pickles</option>
+
+                
+                <option value="happy_farms_cream_cheese">HAPPY FARMS Cream Cheese</option>
+
+                
+                <option value="millville_pancake_mix">MILLVILLE Pancake Mix</option>
+
+                
+                <option value="nature's_nectar_never_from_concentrate_orange_juice_no_pulp">NATURE'S NECTAR Never from Concentrate Orange Juice No Pulp</option>
+
+                
+                <option value="reggano_oven_ready_lasagna_noodles">REGGANO Oven Ready Lasagna Noodles</option>
+
+                
+                <option value="savoritz_assorted_thin_wheat_crackers">SAVORITZ Assorted Thin Wheat Crackers</option>
+
+                
+                <option value="savoritz_round_crackers">SAVORITZ Round Crackers</option>
+
+                
+                <option value="season's_choice_shredded_hash_browns">SEASON'S CHOICE Shredded Hash Browns</option>
+
+                
+                <option value="simply_nature_organic_spinach_or_broccoli">SIMPLY NATURE Organic Spinach or Broccoli</option>
+
+                
+                <option value="southern_grove_dried_mediterranean_apricots">SOUTHERN GROVE Dried Mediterranean Apricots</option>
+
+                
+                <option value="specially_selected_mini_cream_puffs_or_eclairs">SPECIALLY SELECTED Mini Cream Puffs or Eclairs</option>
+
+                
+                <option value="u.s._grade_#1_bite-size_medley_potatoes">U.S. Grade #1 Bite-Size Medley Potatoes</option>
+
+                </select> &nbsp;cost at Aldi? </div>
+                    <div class="sub">Prices valid Dec 9<sup>th</sup> - Dec 15<sup>th</sup>. New products and next update on Dec 16<sup>th</sup></span>    </div>
+                    <div style="clear: both;"></div>           
+                </div>
+    <div class="folium-map" id="map_d1aa9aff879783b9bbde6f3e0f196c3f" ></div>
+        
+
+    <div class="footer">
+        <p>This site is not affiliated with Aldi. The prices are provided for information purpose only. 
+        Store pricing may change without notice and may differ from the information provided on this site. 
+        View price maps of this week on <a href="https://www.aldipricemap.com">aldipricemap.com</a>. 
+            
+        </p>
+        <p>For the week of Dec 9<sup>th</sup>, price maps are available for the following products - 
+                <a href="appleton_farms_spiral_sliced_half_ham.html">APPLETON FARMS Spiral Sliced Half Ham</a>, 
+                <a href="appleton_farms_thick-cut_bacon.html">APPLETON FARMS Thick-Cut Bacon</a>, 
+                <a href="baby_bella_mushrooms.html">Baby Bella Mushrooms</a>, 
+                <a href="bite-size_medley_potatoes.html">Bite-Size Medley Potatoes</a>, 
+                <a href="dynamic_duo_potatoes.html">Dynamic Duo Potatoes</a>, 
+                <a href="friendly_farms_whipped_dairy_topping.html">FRIENDLY FARMS Whipped Dairy Topping</a>, 
+                <a href="great_gherkins_kosher_baby_dill_pickles.html">GREAT GHERKINS Kosher Baby Dill Pickles</a>, 
+                <a href="happy_farms_cream_cheese.html">HAPPY FARMS Cream Cheese</a>, 
+                <a href="millville_pancake_mix.html">MILLVILLE Pancake Mix</a>, 
+                <a href="nature's_nectar_never_from_concentrate_orange_juice_no_pulp.html">NATURE'S NECTAR Never from Concentrate Orange Juice No Pulp</a>, 
+                <a href="reggano_oven_ready_lasagna_noodles.html">REGGANO Oven Ready Lasagna Noodles</a>, 
+                <a href="savoritz_assorted_thin_wheat_crackers.html">SAVORITZ Assorted Thin Wheat Crackers</a>, 
+                <a href="savoritz_round_crackers.html">SAVORITZ Round Crackers</a>, 
+                <a href="season's_choice_shredded_hash_browns.html">SEASON'S CHOICE Shredded Hash Browns</a>, 
+                <a href="simply_nature_organic_spinach_or_broccoli.html">SIMPLY NATURE Organic Spinach or Broccoli</a>, 
+                <a href="southern_grove_dried_mediterranean_apricots.html">SOUTHERN GROVE Dried Mediterranean Apricots</a>, 
+                <a href="specially_selected_mini_cream_puffs_or_eclairs.html">SPECIALLY SELECTED Mini Cream Puffs or Eclairs</a>, 
+                <a href="u.s._grade_#1_bite-size_medley_potatoes.html">U.S. Grade #1 Bite-Size Medley Potatoes</a></p></div></body>
+    <script>
+        function countryHandler(value) {
+            window.location.assign(`${value}.html`);
+        }
+    </script>
+    
+<script>
+    
+    
+            var map_d1aa9aff879783b9bbde6f3e0f196c3f = L.map(
+                "map_d1aa9aff879783b9bbde6f3e0f196c3f",
+                {
+                    center: [37.85002, -95.795788],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_d1aa9aff879783b9bbde6f3e0f196c3f);
+
+            
+
+        
+    
+            var tile_layer_b285c2ef27f6714b0149d73e18c7ac7f = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri \u0026mdash; Esri, DeLorme, NAVTEQ",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b285c2ef27f6714b0149d73e18c7ac7f.addTo(map_d1aa9aff879783b9bbde6f3e0f196c3f);
+        
+    
+            map_d1aa9aff879783b9bbde6f3e0f196c3f.fitBounds(
+                [[32.593461, -120.602194], [43.106579, -70.989382]],
+                {}
+            );
+        
+    
+        function geo_json_b4e6dc1cc5e34b2e50ba652a2a9ae314_styler(feature) {
+            switch(feature.id) {
+                case "5018": case "5114": case "5210": case "5308": case "5423": case "5538": case "5653": case "5766": case "5864": case "5977": case "6075": case "6190": case "6303": case "6401": case "6516": case "6631": case "6746": case "6859": case "6955": 
+                    return {"color": "#b22222", "fillColor": "#b22222", "fillOpacity": 0.5, "radius": 3, "weight": 2};
+                default:
+                    return {"color": "#006400", "fillColor": "#006400", "fillOpacity": 0.5, "radius": 3, "weight": 2};
+            }
+        }
+        function geo_json_b4e6dc1cc5e34b2e50ba652a2a9ae314_highlighter(feature) {
+            switch(feature.id) {
+                default:
+                    return {"fillOpacity": 0.75};
+            }
+        }
+        function geo_json_b4e6dc1cc5e34b2e50ba652a2a9ae314_pointToLayer(feature, latlng) {
+            var opts = {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#3388ff",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 2,
+};
+            
+            let style = geo_json_b4e6dc1cc5e34b2e50ba652a2a9ae314_styler(feature)
+            Object.assign(opts, style)
+            
+            return new L.CircleMarker(latlng, opts)
+        }
+
+        function geo_json_b4e6dc1cc5e34b2e50ba652a2a9ae314_onEachFeature(feature, layer) {
+
+            layer.on({
+                mouseout: function(e) {
+                    if(typeof e.target.setStyle === "function"){
+                            geo_json_b4e6dc1cc5e34b2e50ba652a2a9ae314.resetStyle(e.target);
+                    }
+                },
+                mouseover: function(e) {
+                    if(typeof e.target.setStyle === "function"){
+                        const highlightStyle = geo_json_b4e6dc1cc5e34b2e50ba652a2a9ae314_highlighter(e.target.feature)
+                        e.target.setStyle(highlightStyle);
+                    }
+                },
+            });
+        };
+        var geo_json_b4e6dc1cc5e34b2e50ba652a2a9ae314 = L.geoJson(null, {
+                onEachFeature: geo_json_b4e6dc1cc5e34b2e50ba652a2a9ae314_onEachFeature,
+            
+                style: geo_json_b4e6dc1cc5e34b2e50ba652a2a9ae314_styler,
+                pointToLayer: geo_json_b4e6dc1cc5e34b2e50ba652a2a9ae314_pointToLayer,
+            ...{
+}
+        });
+
+        function geo_json_b4e6dc1cc5e34b2e50ba652a2a9ae314_add (data) {
+            geo_json_b4e6dc1cc5e34b2e50ba652a2a9ae314
+                .addData(data);
+        }
+            geo_json_b4e6dc1cc5e34b2e50ba652a2a9ae314_add({"bbox": [-120.602194, 32.593461, -70.989382, 43.106579], "features": [{"bbox": [-75.2863334, 39.9091272, -75.2863334, 39.9091272], "geometry": {"coordinates": [-75.2863334, 39.9091272], "type": "Point"}, "id": "5018", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Collingdale, PA", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-75.112293, 39.721114, -75.112293, 39.721114], "geometry": {"coordinates": [-75.112293, 39.721114], "type": "Point"}, "id": "5114", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Glassboro, NJ", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-75.6342693, 40.0265815, -75.6342693, 40.0265815], "geometry": {"coordinates": [-75.6342693, 40.0265815], "type": "Point"}, "id": "5210", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Exton, PA", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-75.8721212, 39.9838033, -75.8721212, 39.9838033], "geometry": {"coordinates": [-75.8721212, 39.9838033], "type": "Point"}, "id": "5308", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Coatesville, PA", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-75.086826, 39.86576, -75.086826, 39.86576], "geometry": {"coordinates": [-75.086826, 39.86576], "type": "Point"}, "id": "5423", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Bellmawr, NJ", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-75.2725048, 39.9787666, -75.2725048, 39.9787666], "geometry": {"coordinates": [-75.2725048, 39.9787666], "type": "Point"}, "id": "5538", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Philadelphia, PA", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-75.0476343, 39.744047, -75.0476343, 39.744047], "geometry": {"coordinates": [-75.0476343, 39.744047], "type": "Point"}, "id": "5653", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Turnersville, NJ", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-75.0407607, 39.4336887, -75.0407607, 39.4336887], "geometry": {"coordinates": [-75.0407607, 39.4336887], "type": "Point"}, "id": "5766", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Vineland, NJ", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-75.155659, 39.835367, -75.155659, 39.835367], "geometry": {"coordinates": [-75.155659, 39.835367], "type": "Point"}, "id": "5864", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Woodbury, NJ", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-74.6148731, 39.4370047, -74.6148731, 39.4370047], "geometry": {"coordinates": [-74.6148731, 39.4370047], "type": "Point"}, "id": "5977", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Egg Harbor Twsp., NJ", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-75.0178926, 39.8409672, -75.0178926, 39.8409672], "geometry": {"coordinates": [-75.0178926, 39.8409672], "type": "Point"}, "id": "6075", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Stratford, NJ", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-75.526278, 40.0505259, -75.526278, 40.0505259], "geometry": {"coordinates": [-75.526278, 40.0505259], "type": "Point"}, "id": "6190", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Malvern, PA", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-75.6659497, 39.6698364, -75.6659497, 39.6698364], "geometry": {"coordinates": [-75.6659497, 39.6698364], "type": "Point"}, "id": "6303", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Christiana, DE", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-74.9947532, 39.744375, -74.9947532, 39.744375], "geometry": {"coordinates": [-74.9947532, 39.744375], "type": "Point"}, "id": "6401", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Sicklerville, NJ", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-75.5923288, 39.9678339, -75.5923288, 39.9678339], "geometry": {"coordinates": [-75.5923288, 39.9678339], "type": "Point"}, "id": "6516", "properties": {"Current Price": "219.00 Per Lb.", "Location": "West Chester, PA", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-75.7620548, 39.9949942, -75.7620548, 39.9949942], "geometry": {"coordinates": [-75.7620548, 39.9949942], "type": "Point"}, "id": "6631", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Thorndale, PA", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-75.184405, 39.918012, -75.184405, 39.918012], "geometry": {"coordinates": [-75.184405, 39.918012], "type": "Point"}, "id": "6746", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Philadelphia, PA", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-75.3463382, 39.8766322, -75.3463382, 39.8766322], "geometry": {"coordinates": [-75.3463382, 39.8766322], "type": "Point"}, "id": "6859", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Woodlyn, PA", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-75.5540243, 39.8113188, -75.5540243, 39.8113188], "geometry": {"coordinates": [-75.5540243, 39.8113188], "type": "Point"}, "id": "6955", "properties": {"Current Price": "219.00 Per Lb.", "Location": "Wilmington, DE", "Price": "219.00", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-78.697765, 43.021654, -78.697765, 43.021654], "geometry": {"coordinates": [-78.697765, 43.021654], "type": "Point"}, "id": "7053", "properties": {"Current Price": "2.19 Per Lb.", "Location": "East Amherst, NY", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-78.813391, 42.99198, -78.813391, 42.99198], "geometry": {"coordinates": [-78.813391, 42.99198], "type": "Point"}, "id": "7168", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Amherst, NY", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-78.87984, 42.95432, -78.87984, 42.95432], "geometry": {"coordinates": [-78.87984, 42.95432], "type": "Point"}, "id": "7283", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Buffalo, NY", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-78.992735, 43.106579, -78.992735, 43.106579], "geometry": {"coordinates": [-78.992735, 43.106579], "type": "Point"}, "id": "7398", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Niagara Falls, NY", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-78.774803, 42.906042, -78.774803, 42.906042], "geometry": {"coordinates": [-78.774803, 42.906042], "type": "Point"}, "id": "7513", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Cheektowaga, NY", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-78.733083, 42.97757, -78.733083, 42.97757], "geometry": {"coordinates": [-78.733083, 42.97757], "type": "Point"}, "id": "7628", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Williamsville, NY", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-78.694866, 42.963704, -78.694866, 42.963704], "geometry": {"coordinates": [-78.694866, 42.963704], "type": "Point"}, "id": "7743", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Williamsville, NY", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-78.826757, 43.055406, -78.826757, 43.055406], "geometry": {"coordinates": [-78.826757, 43.055406], "type": "Point"}, "id": "7858", "properties": {"Current Price": "2.19 Per Lb.", "Location": "North Tonawanda, NY", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-78.781746, 42.830469, -78.781746, 42.830469], "geometry": {"coordinates": [-78.781746, 42.830469], "type": "Point"}, "id": "7973", "properties": {"Current Price": "2.19 Per Lb.", "Location": "West Seneca, NY", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-78.752248, 42.795522, -78.752248, 42.795522], "geometry": {"coordinates": [-78.752248, 42.795522], "type": "Point"}, "id": "8088", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Orchard Park, NY", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.62574, 42.1284, -72.62574, 42.1284], "geometry": {"coordinates": [-72.62574, 42.1284], "type": "Point"}, "id": "14796", "properties": {"Current Price": "2.19 Per Lb.", "Location": "West Springfield, MA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.55157, 42.35748, -72.55157, 42.35748], "geometry": {"coordinates": [-72.55157, 42.35748], "type": "Point"}, "id": "14911", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Hadley, MA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-71.497363, 41.815499, -71.497363, 41.815499], "geometry": {"coordinates": [-71.497363, 41.815499], "type": "Point"}, "id": "15026", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Johnston, RI", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.63394, 42.333662, -72.63394, 42.333662], "geometry": {"coordinates": [-72.63394, 42.333662], "type": "Point"}, "id": "15141", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Northampton, MA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-71.51448, 41.9824, -71.51448, 41.9824], "geometry": {"coordinates": [-71.51448, 41.9824], "type": "Point"}, "id": "15256", "properties": {"Current Price": "2.19 Per Lb.", "Location": "North Smithfield, RI", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.68465, 41.55385, -72.68465, 41.55385], "geometry": {"coordinates": [-72.68465, 41.55385], "type": "Point"}, "id": "15371", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Middletown, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-71.35445, 41.85734, -71.35445, 41.85734], "geometry": {"coordinates": [-71.35445, 41.85734], "type": "Point"}, "id": "15486", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Rumford, RI", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-71.8101, 41.3623, -71.8101, 41.3623], "geometry": {"coordinates": [-71.8101, 41.3623], "type": "Point"}, "id": "15601", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Westerly, RI", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.48838, 41.84264, -72.48838, 41.84264], "geometry": {"coordinates": [-72.48838, 41.84264], "type": "Point"}, "id": "15716", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Vernon, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.58104, 41.98989, -72.58104, 41.98989], "geometry": {"coordinates": [-72.58104, 41.98989], "type": "Point"}, "id": "15831", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Enfield, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.0132, 41.56694, -72.0132, 41.56694], "geometry": {"coordinates": [-72.0132, 41.56694], "type": "Point"}, "id": "15946", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Lisbon, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-71.29617, 41.52763, -71.29617, 41.52763], "geometry": {"coordinates": [-71.29617, 41.52763], "type": "Point"}, "id": "16061", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Middletown, RI", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.60874, 41.76455, -72.60874, 41.76455], "geometry": {"coordinates": [-72.60874, 41.76455], "type": "Point"}, "id": "16176", "properties": {"Current Price": "2.19 Per Lb.", "Location": "East Hartford, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.17921, 41.73899, -72.17921, 41.73899], "geometry": {"coordinates": [-72.17921, 41.73899], "type": "Point"}, "id": "16291", "properties": {"Current Price": "2.19 Per Lb.", "Location": "North Windham, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-71.87307, 41.83922, -71.87307, 41.83922], "geometry": {"coordinates": [-71.87307, 41.83922], "type": "Point"}, "id": "16406", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Dayville, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.1257, 41.34208, -72.1257, 41.34208], "geometry": {"coordinates": [-72.1257, 41.34208], "type": "Point"}, "id": "16521", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Waterford, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.055647, 41.34976, -72.055647, 41.34976], "geometry": {"coordinates": [-72.055647, 41.34976], "type": "Point"}, "id": "16636", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Groton, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.872432, 41.638626, -72.872432, 41.638626], "geometry": {"coordinates": [-72.872432, 41.638626], "type": "Point"}, "id": "16751", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Southington, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-73.0843, 41.3391, -73.0843, 41.3391], "geometry": {"coordinates": [-73.0843, 41.3391], "type": "Point"}, "id": "16866", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Derby, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-73.4191, 41.40514, -73.4191, 41.40514], "geometry": {"coordinates": [-73.4191, 41.40514], "type": "Point"}, "id": "16981", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Danbury, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-73.41719, 41.55651, -73.41719, 41.55651], "geometry": {"coordinates": [-73.41719, 41.55651], "type": "Point"}, "id": "17096", "properties": {"Current Price": "2.19 Per Lb.", "Location": "New Milford, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-73.11441, 41.80754, -73.11441, 41.80754], "geometry": {"coordinates": [-73.11441, 41.80754], "type": "Point"}, "id": "17211", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Torrington, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.80993, 41.50601, -72.80993, 41.50601], "geometry": {"coordinates": [-72.80993, 41.50601], "type": "Point"}, "id": "17326", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Wallingford, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.87002, 41.32048, -72.87002, 41.32048], "geometry": {"coordinates": [-72.87002, 41.32048], "type": "Point"}, "id": "17441", "properties": {"Current Price": "2.19 Per Lb.", "Location": "New Haven, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.92216, 41.66648, -72.92216, 41.66648], "geometry": {"coordinates": [-72.92216, 41.66648], "type": "Point"}, "id": "17556", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Bristol, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.97852, 41.26848, -72.97852, 41.26848], "geometry": {"coordinates": [-72.97852, 41.26848], "type": "Point"}, "id": "17671", "properties": {"Current Price": "2.19 Per Lb.", "Location": "West Haven, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.71258, 41.679, -72.71258, 41.679], "geometry": {"coordinates": [-72.71258, 41.679], "type": "Point"}, "id": "17786", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Newington, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-73.07436, 41.22166, -73.07436, 41.22166], "geometry": {"coordinates": [-73.07436, 41.22166], "type": "Point"}, "id": "17901", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Milford, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-73.03069, 41.5796, -73.03069, 41.5796], "geometry": {"coordinates": [-73.03069, 41.5796], "type": "Point"}, "id": "18016", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Waterbury, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-74.05197, 41.50293, -74.05197, 41.50293], "geometry": {"coordinates": [-74.05197, 41.50293], "type": "Point"}, "id": "18131", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Newburgh, NY", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.919283, 41.373003, -72.919283, 41.373003], "geometry": {"coordinates": [-72.919283, 41.373003], "type": "Point"}, "id": "18246", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Hamden, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.65139, 41.67679, -72.65139, 41.67679], "geometry": {"coordinates": [-72.65139, 41.67679], "type": "Point"}, "id": "18361", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Rocky Hill, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-71.49851, 42.1508, -71.49851, 42.1508], "geometry": {"coordinates": [-71.49851, 42.1508], "type": "Point"}, "id": "18476", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Milford, MA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-71.083, 42.40762, -71.083, 42.40762], "geometry": {"coordinates": [-71.083, 42.40762], "type": "Point"}, "id": "18591", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Medford, MA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.730833, 42.114227, -72.730833, 42.114227], "geometry": {"coordinates": [-72.730833, 42.114227], "type": "Point"}, "id": "18706", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Westfield, MA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.884812, 41.824377, -72.884812, 41.824377], "geometry": {"coordinates": [-72.884812, 41.824377], "type": "Point"}, "id": "18821", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Canton, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.55282, 41.81391, -72.55282, 41.81391], "geometry": {"coordinates": [-72.55282, 41.81391], "type": "Point"}, "id": "18936", "properties": {"Current Price": "2.19 Per Lb.", "Location": "South Windsor, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-71.379622, 42.304061, -71.379622, 42.304061], "geometry": {"coordinates": [-71.379622, 42.304061], "type": "Point"}, "id": "19051", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Natick, MA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-71.20144, 42.15574, -71.20144, 42.15574], "geometry": {"coordinates": [-71.20144, 42.15574], "type": "Point"}, "id": "19166", "properties": {"Current Price": "2.19 Per Lb.", "Location": "East Walpole, MA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.827702, 41.276429, -72.827702, 41.276429], "geometry": {"coordinates": [-72.827702, 41.276429], "type": "Point"}, "id": "19281", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Branford, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-70.989382, 41.641265, -70.989382, 41.641265], "geometry": {"coordinates": [-70.989382, 41.641265], "type": "Point"}, "id": "19396", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Dartmouth, MA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-73.228433, 41.177486, -73.228433, 41.177486], "geometry": {"coordinates": [-73.228433, 41.177486], "type": "Point"}, "id": "19511", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Fairfield, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.81139, 41.55199, -72.81139, 41.55199], "geometry": {"coordinates": [-72.81139, 41.55199], "type": "Point"}, "id": "19626", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Meriden, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.95824, 40.94582, -72.95824, 40.94582], "geometry": {"coordinates": [-72.95824, 40.94582], "type": "Point"}, "id": "19739", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Rocky Point, NY", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-73.22712832514, 41.299161112353, -73.22712832514, 41.299161112353], "geometry": {"coordinates": [-73.22712832514, 41.299161112353], "type": "Point"}, "id": "19837", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Monroe, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-72.83896, 41.67304, -72.83896, 41.67304], "geometry": {"coordinates": [-72.83896, 41.67304], "type": "Point"}, "id": "19952", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Plainville, CT", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.061889, 34.034756, -117.061889, 34.034756], "geometry": {"coordinates": [-117.061889, 34.034756], "type": "Point"}, "id": "30757", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Yucaipa, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-118.319851, 34.18058, -118.319851, 34.18058], "geometry": {"coordinates": [-118.319851, 34.18058], "type": "Point"}, "id": "30907", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Burbank, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.934671, 33.917893, -117.934671, 33.917893], "geometry": {"coordinates": [-117.934671, 33.917893], "type": "Point"}, "id": "31057", "properties": {"Current Price": "2.19 Per Lb.", "Location": "La Habra, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.4368, 34.07305, -117.4368, 34.07305], "geometry": {"coordinates": [-117.4368, 34.07305], "type": "Point"}, "id": "31207", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Fontana, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-116.40566, 34.12548, -116.40566, 34.12548], "geometry": {"coordinates": [-116.40566, 34.12548], "type": "Point"}, "id": "31357", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Yucca Valley, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.546, 33.9733, -117.546, 33.9733], "geometry": {"coordinates": [-117.546, 33.9733], "type": "Point"}, "id": "31507", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Mira Loma, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-118.12514, 33.934814, -118.12514, 33.934814], "geometry": {"coordinates": [-118.12514, 33.934814], "type": "Point"}, "id": "31657", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Downey, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.172843, 32.906076, -117.172843, 32.906076], "geometry": {"coordinates": [-117.172843, 32.906076], "type": "Point"}, "id": "31807", "properties": {"Current Price": "2.19 Per Lb.", "Location": "San Diego, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-118.3036821, 33.8895418, -118.3036821, 33.8895418], "geometry": {"coordinates": [-118.3036821, 33.8895418], "type": "Point"}, "id": "31957", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Gardena, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.94303, 33.829266, -117.94303, 33.829266], "geometry": {"coordinates": [-117.94303, 33.829266], "type": "Point"}, "id": "32107", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Anaheim, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.723293, 33.609773, -117.723293, 33.609773], "geometry": {"coordinates": [-117.723293, 33.609773], "type": "Point"}, "id": "32257", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Laguna Woods, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.6969, 33.62316, -117.6969, 33.62316], "geometry": {"coordinates": [-117.6969, 33.62316], "type": "Point"}, "id": "32407", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Lake Forest, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.97028, 33.714804, -117.97028, 33.714804], "geometry": {"coordinates": [-117.97028, 33.714804], "type": "Point"}, "id": "32557", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Fountain Valley, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-120.426802, 34.925453, -120.426802, 34.925453], "geometry": {"coordinates": [-120.426802, 34.925453], "type": "Point"}, "id": "32707", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Santa Maria, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-119.3115, 36.2908, -119.3115, 36.2908], "geometry": {"coordinates": [-119.3115, 36.2908], "type": "Point"}, "id": "32857", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Visalia, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-119.82794, 36.80861, -119.82794, 36.80861], "geometry": {"coordinates": [-119.82794, 36.80861], "type": "Point"}, "id": "33007", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Fresno, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.097344, 33.48145, -117.097344, 33.48145], "geometry": {"coordinates": [-117.097344, 33.48145], "type": "Point"}, "id": "33157", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Temecula, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-118.622595, 34.187148, -118.622595, 34.187148], "geometry": {"coordinates": [-118.622595, 34.187148], "type": "Point"}, "id": "33307", "properties": {"Current Price": "2.19 Per Lb.", "Location": "West Hills, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.988061, 33.848672, -117.988061, 33.848672], "geometry": {"coordinates": [-117.988061, 33.848672], "type": "Point"}, "id": "33457", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Buena Park, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.281751, 33.207965, -117.281751, 33.207965], "geometry": {"coordinates": [-117.281751, 33.207965], "type": "Point"}, "id": "33607", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Oceanside, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-116.9633, 32.80716, -116.9633, 32.80716], "geometry": {"coordinates": [-116.9633, 32.80716], "type": "Point"}, "id": "33757", "properties": {"Current Price": "2.19 Per Lb.", "Location": "El Cajon, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.007784, 32.804557, -117.007784, 32.804557], "geometry": {"coordinates": [-117.007784, 32.804557], "type": "Point"}, "id": "33907", "properties": {"Current Price": "2.19 Per Lb.", "Location": "San Diego, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.205568, 33.131408, -117.205568, 33.131408], "geometry": {"coordinates": [-117.205568, 33.131408], "type": "Point"}, "id": "34057", "properties": {"Current Price": "2.19 Per Lb.", "Location": "San Marcos, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.176843, 33.682877, -117.176843, 33.682877], "geometry": {"coordinates": [-117.176843, 33.682877], "type": "Point"}, "id": "34207", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Menifee, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.1425482, 33.506299, -117.1425482, 33.506299], "geometry": {"coordinates": [-117.1425482, 33.506299], "type": "Point"}, "id": "34357", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Temecula, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.4599, 34.0135, -117.4599, 34.0135], "geometry": {"coordinates": [-117.4599, 34.0135], "type": "Point"}, "id": "34507", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Jurupa Valley, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.2274, 33.8874, -117.2274, 33.8874], "geometry": {"coordinates": [-117.2274, 33.8874], "type": "Point"}, "id": "34657", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Moreno Valley, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-116.492912, 33.818763, -116.492912, 33.818763], "geometry": {"coordinates": [-116.492912, 33.818763], "type": "Point"}, "id": "34807", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Palm Springs, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.064703, 33.132859, -117.064703, 33.132859], "geometry": {"coordinates": [-117.064703, 33.132859], "type": "Point"}, "id": "34957", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Escondido, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.10395, 33.112869, -117.10395, 33.112869], "geometry": {"coordinates": [-117.10395, 33.112869], "type": "Point"}, "id": "35107", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Escondido, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.228269, 33.808737, -117.228269, 33.808737], "geometry": {"coordinates": [-117.228269, 33.808737], "type": "Point"}, "id": "35257", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Perris, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-118.1809026, 33.78277752406, -118.1809026, 33.78277752406], "geometry": {"coordinates": [-118.1809026, 33.78277752406], "type": "Point"}, "id": "35407", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Long Beach, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.276131, 33.936734, -117.276131, 33.936734], "geometry": {"coordinates": [-117.276131, 33.936734], "type": "Point"}, "id": "35557", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Moreno Valley, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.339307, 33.691995, -117.339307, 33.691995], "geometry": {"coordinates": [-117.339307, 33.691995], "type": "Point"}, "id": "35707", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Lake Elsinore, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.1246, 32.91744, -117.1246, 32.91744], "geometry": {"coordinates": [-117.1246, 32.91744], "type": "Point"}, "id": "35857", "properties": {"Current Price": "2.19 Per Lb.", "Location": "San Diego, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-118.145193, 34.600732, -118.145193, 34.600732], "geometry": {"coordinates": [-118.145193, 34.600732], "type": "Point"}, "id": "36007", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Palmdale, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.141026, 33.552304, -117.141026, 33.552304], "geometry": {"coordinates": [-117.141026, 33.552304], "type": "Point"}, "id": "36157", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Murrieta, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-116.949396, 33.925508, -116.949396, 33.925508], "geometry": {"coordinates": [-116.949396, 33.925508], "type": "Point"}, "id": "36307", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Beaumont, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.372004, 34.427908, -117.372004, 34.427908], "geometry": {"coordinates": [-117.372004, 34.427908], "type": "Point"}, "id": "36457", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Hesperia, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.089637, 32.65102, -117.089637, 32.65102], "geometry": {"coordinates": [-117.089637, 32.65102], "type": "Point"}, "id": "36607", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Chula Vista, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-116.87938, 33.03844, -116.87938, 33.03844], "geometry": {"coordinates": [-116.87938, 33.03844], "type": "Point"}, "id": "36757", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Ramona, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.035181, 32.593461, -117.035181, 32.593461], "geometry": {"coordinates": [-117.035181, 32.593461], "type": "Point"}, "id": "36907", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Chula Vista, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.182807, 32.819796, -117.182807, 32.819796], "geometry": {"coordinates": [-117.182807, 32.819796], "type": "Point"}, "id": "37057", "properties": {"Current Price": "2.19 Per Lb.", "Location": "San Diego, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.260398, 33.055673, -117.260398, 33.055673], "geometry": {"coordinates": [-117.260398, 33.055673], "type": "Point"}, "id": "37207", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Encinitas, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-118.540431, 34.381612, -118.540431, 34.381612], "geometry": {"coordinates": [-118.540431, 34.381612], "type": "Point"}, "id": "37357", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Santa Clarita, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.038736, 32.957492, -117.038736, 32.957492], "geometry": {"coordinates": [-117.038736, 32.957492], "type": "Point"}, "id": "37507", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Poway, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-118.8757, 34.1826, -118.8757, 34.1826], "geometry": {"coordinates": [-118.8757, 34.1826], "type": "Point"}, "id": "37657", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Thousand Oaks, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-119.23451, 34.26074, -119.23451, 34.26074], "geometry": {"coordinates": [-119.23451, 34.26074], "type": "Point"}, "id": "37807", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Ventura, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.7185, 34.0755, -117.7185, 34.0755], "geometry": {"coordinates": [-117.7185, 34.0755], "type": "Point"}, "id": "37957", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Pomona, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-118.4741630822, 34.416643298673, -118.4741630822, 34.416643298673], "geometry": {"coordinates": [-118.4741630822, 34.416643298673], "type": "Point"}, "id": "38107", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Santa Clarita, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-118.26065, 33.84234, -118.26065, 33.84234], "geometry": {"coordinates": [-118.26065, 33.84234], "type": "Point"}, "id": "38257", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Carson, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-112.55529, 33.43374, -112.55529, 33.43374], "geometry": {"coordinates": [-112.55529, 33.43374], "type": "Point"}, "id": "38407", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Buckeye, AZ", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-111.6345969, 33.2648599, -111.6345969, 33.2648599], "geometry": {"coordinates": [-111.6345969, 33.2648599], "type": "Point"}, "id": "38558", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Queen Creek, AZ", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-112.18854, 33.63799, -112.18854, 33.63799], "geometry": {"coordinates": [-112.18854, 33.63799], "type": "Point"}, "id": "38709", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Glendale, AZ", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-111.9102274342, 33.391606974819, -111.9102274342, 33.391606974819], "geometry": {"coordinates": [-111.9102274342, 33.391606974819], "type": "Point"}, "id": "38860", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Tempe, AZ", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-111.860423, 33.264147, -111.860423, 33.264147], "geometry": {"coordinates": [-111.860423, 33.264147], "type": "Point"}, "id": "39011", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Chandler, AZ", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-112.18366, 33.37687, -112.18366, 33.37687], "geometry": {"coordinates": [-112.18366, 33.37687], "type": "Point"}, "id": "39162", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Laveen, AZ", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-112.0519, 33.63983, -112.0519, 33.63983], "geometry": {"coordinates": [-112.0519, 33.63983], "type": "Point"}, "id": "39313", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Phoenix, AZ", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-112.2711, 33.70758, -112.2711, 33.70758], "geometry": {"coordinates": [-112.2711, 33.70758], "type": "Point"}, "id": "39464", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Peoria, AZ", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-112.39175, 33.45623, -112.39175, 33.45623], "geometry": {"coordinates": [-112.39175, 33.45623], "type": "Point"}, "id": "39615", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Goodyear, AZ", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-111.60047, 33.36498, -111.60047, 33.36498], "geometry": {"coordinates": [-111.60047, 33.36498], "type": "Point"}, "id": "39766", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Mesa, AZ", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-111.7511, 33.29523, -111.7511, 33.29523], "geometry": {"coordinates": [-111.7511, 33.29523], "type": "Point"}, "id": "39917", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Gilbert, AZ", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-111.9854, 33.59941, -111.9854, 33.59941], "geometry": {"coordinates": [-111.9854, 33.59941], "type": "Point"}, "id": "40068", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Phoenix, AZ", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-120.602194, 35.1193, -120.602194, 35.1193], "geometry": {"coordinates": [-120.602194, 35.1193], "type": "Point"}, "id": "40219", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Arroyo Grande, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.167912, 33.599544, -117.167912, 33.599544], "geometry": {"coordinates": [-117.167912, 33.599544], "type": "Point"}, "id": "40369", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Murrieta, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-116.181336, 33.681971, -116.181336, 33.681971], "geometry": {"coordinates": [-116.181336, 33.681971], "type": "Point"}, "id": "40519", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Coachella, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-117.8095972, 33.7488444, -117.8095972, 33.7488444], "geometry": {"coordinates": [-117.8095972, 33.7488444], "type": "Point"}, "id": "40669", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Tustin, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-120.45845, 34.64858, -120.45845, 34.64858], "geometry": {"coordinates": [-120.45845, 34.64858], "type": "Point"}, "id": "40819", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Lompoc, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-118.3501, 33.87512, -118.3501, 33.87512], "geometry": {"coordinates": [-118.3501, 33.87512], "type": "Point"}, "id": "40969", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Torrance, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-119.0258418, 36.052311, -119.0258418, 36.052311], "geometry": {"coordinates": [-119.0258418, 36.052311], "type": "Point"}, "id": "41119", "properties": {"Current Price": "2.19 Per Lb.", "Location": "Porterville, CA", "Price": "2.19", "Product": "APPLETON FARMS Spiral Sliced Half Ham", "__folium_color": "#006400"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+    geo_json_b4e6dc1cc5e34b2e50ba652a2a9ae314.bindTooltip(
+    function(layer){
+    let div = L.DomUtil.create('div');
+    
+    let handleObject = feature => {
+        if (feature === null) {
+            return '';
+        } else if (typeof(feature)=='object') {
+            return JSON.stringify(feature);
+        } else {
+            return feature;
+        }
+    }
+    let fields = ["Product", "Current Price", "Location"];
+    let aliases = ["Product", "Current Price", "Location"];
+    let table = '<table>' +
+        String(
+        fields.map(
+        (v,i)=>
+        `<tr>
+            <td>${handleObject(layer.feature.properties[v])}</td>
+        </tr>`).join(''))
+    +'</table>';
+    div.innerHTML=table;
+    
+    return div
+    }
+    ,{
+  "sticky": true,
+  "className": "foliumtooltip",
+});
+                     
+    
+            geo_json_b4e6dc1cc5e34b2e50ba652a2a9ae314.addTo(map_d1aa9aff879783b9bbde6f3e0f196c3f);
+        
+</script>
+</html>

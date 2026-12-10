@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html>
+<head><title>Aldi Price Map - U.S. Grade #1 Bite-Size Medley Potatoes</title>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" /><meta name="description" content="How much do U.S. Grade #1 Bite-Size Medley Potatoes cost at Aldi?">
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_68f3adb56eac34d3c7c5401a4ac1e03f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    
+                    <style>
+                        .foliumtooltip {
+                            font-size: 18px;
+                        }
+                       .foliumtooltip table{
+                            margin: auto;
+                        }
+                        .foliumtooltip tr{
+                            text-align: left;
+                        }
+                        .foliumtooltip th{
+                            padding: 2px; padding-right: 8px;
+                        }
+                    </style>
+            
+    
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+    <script>$( function() {
+        $( ".maplegend" ).draggable({
+            start: function (event, ui) {
+                $(this).css({
+                    right: "auto",
+                    top: "auto",
+                    bottom: "auto"
+                });
+            }
+        });
+    });
+    </script>
+    <style type='text/css'>
+      .maplegend {
+        position: absolute;
+        z-index:9999;
+        background-color: rgba(255, 255, 255, .8);
+        border-radius: 5px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        padding: 10px;
+        font: 12px/14px Arial, Helvetica, sans-serif;
+        right: 10px;
+        bottom: 20px;
+      }
+      .maplegend .legend-title {
+        text-align: left;
+        margin-bottom: 5px;
+        font-weight: bold;
+        }
+      .maplegend .legend-scale ul {
+        margin: 0;
+        margin-bottom: 0px;
+        padding: 0;
+        float: left;
+        list-style: none;
+        }
+      .maplegend .legend-scale ul li {
+        list-style: none;
+        margin-left: 0;
+        line-height: 16px;
+        margin-bottom: 2px;
+        }
+      .maplegend ul.legend-labels li span {
+        display: block;
+        float: left;
+        height: 14px;
+        width: 14px;
+        margin-right: 5px;
+        margin-left: 0;
+        border: 0px solid #ccc;
+        }
+      .maplegend .legend-source {
+        color: #777;
+        clear: both;
+        }
+      .maplegend a {
+        color: #777;
+        }
+    </style>
+    
+
+    <style>
+                            .header {
+                                
+                                width: 100%;
+                                padding-top: 10px;
+                                padding-bottom: 10px;
+                                font-size: 18px;
+                                font-weight: 800;
+                                background-color: #001f78;
+                                color: #FFF;
+                                padding-left: 20px;
+                            }
+                            .footer{
+                                width: 100%;
+                                padding-top: 10px;
+                                padding-bottom: 10px;
+                                padding-left: 20px;
+                                padding-right: 10px;
+                                background-color: #001f78;
+                                color: #FFF;
+                            }
+                            .banner {
+                                padding-top: 20px;
+                                padding-bottom: 15px;
+                                padding-left: 20px;
+                                padding-right: 10px;
+                                text-align: center;
+                                font-size: 18px;
+                                font-weight: 600;
+                                
+                                background-color: #ffbf45;
+                            }
+
+                            .header option {
+                                font-weight: 800;
+                            }
+                            .header select {
+                                font-weight: 800; 
+                                max-width: 250px;                            
+                            }
+                            .header .main {                            
+                                float: left;
+                            }
+                            .header .sub {
+                                font-size: 14px;
+                                font-weight: 600;
+                                color: 	#ffbf45;
+                                float: right;
+                                padding-top: 10px;
+                                padding-right: 20px;
+                            }
+                            .header a, .footer a {
+                                color: 	#ffbf45;
+                            }
+                        </style>
+    </head>
+<body>
+    
+    
+    <div id='maplegend Price' class='maplegend'>
+        <div class='legend-title'>Price</div>
+        <div class='legend-scale'>
+            <ul class='legend-labels'>
+                <li><span style='background:#006400'></span>2.55</li>
+                <li><span style='background:#b22222'></span>2.79</li>
+            </ul>
+        </div>
+    </div>
+    
+    
+            
+    <div class="header">
+                    <div class="main">How much do &nbsp;<select name="products" id="products" onchange="countryHandler(this.value)">
+                            
+                <option value="appleton_farms_spiral_sliced_half_ham">APPLETON FARMS Spiral Sliced Half Ham</option>
+
+                
+                <option value="appleton_farms_thick-cut_bacon">APPLETON FARMS Thick-Cut Bacon</option>
+
+                
+                <option value="baby_bella_mushrooms">Baby Bella Mushrooms</option>
+
+                
+                <option value="bite-size_medley_potatoes">Bite-Size Medley Potatoes</option>
+
+                
+                <option value="dynamic_duo_potatoes">Dynamic Duo Potatoes</option>
+
+                
+                <option value="friendly_farms_whipped_dairy_topping">FRIENDLY FARMS Whipped Dairy Topping</option>
+
+                
+                <option value="great_gherkins_kosher_baby_dill_pickles">GREAT GHERKINS Kosher Baby Dill Pickles</option>
+
+                
+                <option value="happy_farms_cream_cheese">HAPPY FARMS Cream Cheese</option>
+
+                
+                <option value="millville_pancake_mix">MILLVILLE Pancake Mix</option>
+
+                
+                <option value="nature's_nectar_never_from_concentrate_orange_juice_no_pulp">NATURE'S NECTAR Never from Concentrate Orange Juice No Pulp</option>
+
+                
+                <option value="reggano_oven_ready_lasagna_noodles">REGGANO Oven Ready Lasagna Noodles</option>
+
+                
+                <option value="savoritz_assorted_thin_wheat_crackers">SAVORITZ Assorted Thin Wheat Crackers</option>
+
+                
+                <option value="savoritz_round_crackers">SAVORITZ Round Crackers</option>
+
+                
+                <option value="season's_choice_shredded_hash_browns">SEASON'S CHOICE Shredded Hash Browns</option>
+
+                
+                <option value="simply_nature_organic_spinach_or_broccoli">SIMPLY NATURE Organic Spinach or Broccoli</option>
+
+                
+                <option value="southern_grove_dried_mediterranean_apricots">SOUTHERN GROVE Dried Mediterranean Apricots</option>
+
+                
+                <option value="specially_selected_mini_cream_puffs_or_eclairs">SPECIALLY SELECTED Mini Cream Puffs or Eclairs</option>
+
+                
+                <option value="u.s._grade_#1_bite-size_medley_potatoes" selected>U.S. Grade #1 Bite-Size Medley Potatoes</option>
+
+                </select> &nbsp;cost at Aldi? </div>
+                    <div class="sub">Prices valid Dec 9<sup>th</sup> - Dec 15<sup>th</sup>. New products and next update on Dec 16<sup>th</sup></span>    </div>
+                    <div style="clear: both;"></div>           
+                </div>
+    <div class="folium-map" id="map_68f3adb56eac34d3c7c5401a4ac1e03f" ></div>
+        
+
+    <div class="footer">
+        <p>This site is not affiliated with Aldi. The prices are provided for information purpose only. 
+        Store pricing may change without notice and may differ from the information provided on this site. 
+        View price maps of this week on <a href="https://www.aldipricemap.com">aldipricemap.com</a>. 
+            
+        </p>
+        <p>For the week of Dec 9<sup>th</sup>, price maps are available for the following products - 
+                <a href="appleton_farms_spiral_sliced_half_ham.html">APPLETON FARMS Spiral Sliced Half Ham</a>, 
+                <a href="appleton_farms_thick-cut_bacon.html">APPLETON FARMS Thick-Cut Bacon</a>, 
+                <a href="baby_bella_mushrooms.html">Baby Bella Mushrooms</a>, 
+                <a href="bite-size_medley_potatoes.html">Bite-Size Medley Potatoes</a>, 
+                <a href="dynamic_duo_potatoes.html">Dynamic Duo Potatoes</a>, 
+                <a href="friendly_farms_whipped_dairy_topping.html">FRIENDLY FARMS Whipped Dairy Topping</a>, 
+                <a href="great_gherkins_kosher_baby_dill_pickles.html">GREAT GHERKINS Kosher Baby Dill Pickles</a>, 
+                <a href="happy_farms_cream_cheese.html">HAPPY FARMS Cream Cheese</a>, 
+                <a href="millville_pancake_mix.html">MILLVILLE Pancake Mix</a>, 
+                <a href="nature's_nectar_never_from_concentrate_orange_juice_no_pulp.html">NATURE'S NECTAR Never from Concentrate Orange Juice No Pulp</a>, 
+                <a href="reggano_oven_ready_lasagna_noodles.html">REGGANO Oven Ready Lasagna Noodles</a>, 
+                <a href="savoritz_assorted_thin_wheat_crackers.html">SAVORITZ Assorted Thin Wheat Crackers</a>, 
+                <a href="savoritz_round_crackers.html">SAVORITZ Round Crackers</a>, 
+                <a href="season's_choice_shredded_hash_browns.html">SEASON'S CHOICE Shredded Hash Browns</a>, 
+                <a href="simply_nature_organic_spinach_or_broccoli.html">SIMPLY NATURE Organic Spinach or Broccoli</a>, 
+                <a href="southern_grove_dried_mediterranean_apricots.html">SOUTHERN GROVE Dried Mediterranean Apricots</a>, 
+                <a href="specially_selected_mini_cream_puffs_or_eclairs.html">SPECIALLY SELECTED Mini Cream Puffs or Eclairs</a>, 
+                <a href="u.s._grade_#1_bite-size_medley_potatoes.html">U.S. Grade #1 Bite-Size Medley Potatoes</a></p></div></body>
+    <script>
+        function countryHandler(value) {
+            window.location.assign(`${value}.html`);
+        }
+    </script>
+    
+<script>
+    
+    
+            var map_68f3adb56eac34d3c7c5401a4ac1e03f = L.map(
+                "map_68f3adb56eac34d3c7c5401a4ac1e03f",
+                {
+                    center: [42.026199500000004, -74.99105850000001],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_68f3adb56eac34d3c7c5401a4ac1e03f);
+
+            
+
+        
+    
+            var tile_layer_cfdce5ec6f917cb27cc99189a9f8bbb6 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri \u0026mdash; Esri, DeLorme, NAVTEQ",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_cfdce5ec6f917cb27cc99189a9f8bbb6.addTo(map_68f3adb56eac34d3c7c5401a4ac1e03f);
+        
+    
+            map_68f3adb56eac34d3c7c5401a4ac1e03f.fitBounds(
+                [[40.94582, -78.992735], [43.106579, -70.989382]],
+                {}
+            );
+        
+    
+        function geo_json_752a6a3ecb345129206f78c7f5552c08_styler(feature) {
+            switch(feature.id) {
+                case "19821": 
+                    return {"color": "#006400", "fillColor": "#006400", "fillOpacity": 0.5, "radius": 3, "weight": 2};
+                default:
+                    return {"color": "#b22222", "fillColor": "#b22222", "fillOpacity": 0.5, "radius": 3, "weight": 2};
+            }
+        }
+        function geo_json_752a6a3ecb345129206f78c7f5552c08_highlighter(feature) {
+            switch(feature.id) {
+                default:
+                    return {"fillOpacity": 0.75};
+            }
+        }
+        function geo_json_752a6a3ecb345129206f78c7f5552c08_pointToLayer(feature, latlng) {
+            var opts = {
+  "stroke": true,
+  "color": "#3388ff",
+  "weight": 3,
+  "opacity": 1.0,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": null,
+  "dashOffset": null,
+  "fill": true,
+  "fillColor": "#3388ff",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "radius": 2,
+};
+            
+            let style = geo_json_752a6a3ecb345129206f78c7f5552c08_styler(feature)
+            Object.assign(opts, style)
+            
+            return new L.CircleMarker(latlng, opts)
+        }
+
+        function geo_json_752a6a3ecb345129206f78c7f5552c08_onEachFeature(feature, layer) {
+
+            layer.on({
+                mouseout: function(e) {
+                    if(typeof e.target.setStyle === "function"){
+                            geo_json_752a6a3ecb345129206f78c7f5552c08.resetStyle(e.target);
+                    }
+                },
+                mouseover: function(e) {
+                    if(typeof e.target.setStyle === "function"){
+                        const highlightStyle = geo_json_752a6a3ecb345129206f78c7f5552c08_highlighter(e.target.feature)
+                        e.target.setStyle(highlightStyle);
+                    }
+                },
+            });
+        };
+        var geo_json_752a6a3ecb345129206f78c7f5552c08 = L.geoJson(null, {
+                onEachFeature: geo_json_752a6a3ecb345129206f78c7f5552c08_onEachFeature,
+            
+                style: geo_json_752a6a3ecb345129206f78c7f5552c08_styler,
+                pointToLayer: geo_json_752a6a3ecb345129206f78c7f5552c08_pointToLayer,
+            ...{
+}
+        });
+
+        function geo_json_752a6a3ecb345129206f78c7f5552c08_add (data) {
+            geo_json_752a6a3ecb345129206f78c7f5552c08
+                .addData(data);
+        }
+            geo_json_752a6a3ecb345129206f78c7f5552c08_add({"bbox": [-78.992735, 40.94582, -70.989382, 43.106579], "features": [{"bbox": [-78.697765, 43.021654, -78.697765, 43.021654], "geometry": {"coordinates": [-78.697765, 43.021654], "type": "Point"}, "id": "7154", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "East Amherst, NY", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-78.813391, 42.99198, -78.813391, 42.99198], "geometry": {"coordinates": [-78.813391, 42.99198], "type": "Point"}, "id": "7269", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Amherst, NY", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-78.87984, 42.95432, -78.87984, 42.95432], "geometry": {"coordinates": [-78.87984, 42.95432], "type": "Point"}, "id": "7384", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Buffalo, NY", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-78.992735, 43.106579, -78.992735, 43.106579], "geometry": {"coordinates": [-78.992735, 43.106579], "type": "Point"}, "id": "7499", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Niagara Falls, NY", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-78.774803, 42.906042, -78.774803, 42.906042], "geometry": {"coordinates": [-78.774803, 42.906042], "type": "Point"}, "id": "7614", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Cheektowaga, NY", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-78.733083, 42.97757, -78.733083, 42.97757], "geometry": {"coordinates": [-78.733083, 42.97757], "type": "Point"}, "id": "7729", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Williamsville, NY", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-78.694866, 42.963704, -78.694866, 42.963704], "geometry": {"coordinates": [-78.694866, 42.963704], "type": "Point"}, "id": "7844", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Williamsville, NY", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-78.826757, 43.055406, -78.826757, 43.055406], "geometry": {"coordinates": [-78.826757, 43.055406], "type": "Point"}, "id": "7959", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "North Tonawanda, NY", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-78.781746, 42.830469, -78.781746, 42.830469], "geometry": {"coordinates": [-78.781746, 42.830469], "type": "Point"}, "id": "8074", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "West Seneca, NY", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-78.752248, 42.795522, -78.752248, 42.795522], "geometry": {"coordinates": [-78.752248, 42.795522], "type": "Point"}, "id": "8189", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Orchard Park, NY", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.62574, 42.1284, -72.62574, 42.1284], "geometry": {"coordinates": [-72.62574, 42.1284], "type": "Point"}, "id": "14897", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "West Springfield, MA", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.55157, 42.35748, -72.55157, 42.35748], "geometry": {"coordinates": [-72.55157, 42.35748], "type": "Point"}, "id": "15012", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Hadley, MA", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-71.497363, 41.815499, -71.497363, 41.815499], "geometry": {"coordinates": [-71.497363, 41.815499], "type": "Point"}, "id": "15127", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Johnston, RI", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.63394, 42.333662, -72.63394, 42.333662], "geometry": {"coordinates": [-72.63394, 42.333662], "type": "Point"}, "id": "15242", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Northampton, MA", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-71.51448, 41.9824, -71.51448, 41.9824], "geometry": {"coordinates": [-71.51448, 41.9824], "type": "Point"}, "id": "15357", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "North Smithfield, RI", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.68465, 41.55385, -72.68465, 41.55385], "geometry": {"coordinates": [-72.68465, 41.55385], "type": "Point"}, "id": "15472", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Middletown, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-71.35445, 41.85734, -71.35445, 41.85734], "geometry": {"coordinates": [-71.35445, 41.85734], "type": "Point"}, "id": "15587", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Rumford, RI", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-71.8101, 41.3623, -71.8101, 41.3623], "geometry": {"coordinates": [-71.8101, 41.3623], "type": "Point"}, "id": "15702", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Westerly, RI", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.48838, 41.84264, -72.48838, 41.84264], "geometry": {"coordinates": [-72.48838, 41.84264], "type": "Point"}, "id": "15817", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Vernon, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.58104, 41.98989, -72.58104, 41.98989], "geometry": {"coordinates": [-72.58104, 41.98989], "type": "Point"}, "id": "15932", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Enfield, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.0132, 41.56694, -72.0132, 41.56694], "geometry": {"coordinates": [-72.0132, 41.56694], "type": "Point"}, "id": "16047", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Lisbon, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-71.29617, 41.52763, -71.29617, 41.52763], "geometry": {"coordinates": [-71.29617, 41.52763], "type": "Point"}, "id": "16162", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Middletown, RI", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.60874, 41.76455, -72.60874, 41.76455], "geometry": {"coordinates": [-72.60874, 41.76455], "type": "Point"}, "id": "16277", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "East Hartford, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.17921, 41.73899, -72.17921, 41.73899], "geometry": {"coordinates": [-72.17921, 41.73899], "type": "Point"}, "id": "16392", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "North Windham, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-71.87307, 41.83922, -71.87307, 41.83922], "geometry": {"coordinates": [-71.87307, 41.83922], "type": "Point"}, "id": "16507", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Dayville, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.1257, 41.34208, -72.1257, 41.34208], "geometry": {"coordinates": [-72.1257, 41.34208], "type": "Point"}, "id": "16622", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Waterford, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.055647, 41.34976, -72.055647, 41.34976], "geometry": {"coordinates": [-72.055647, 41.34976], "type": "Point"}, "id": "16737", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Groton, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.872432, 41.638626, -72.872432, 41.638626], "geometry": {"coordinates": [-72.872432, 41.638626], "type": "Point"}, "id": "16852", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Southington, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-73.0843, 41.3391, -73.0843, 41.3391], "geometry": {"coordinates": [-73.0843, 41.3391], "type": "Point"}, "id": "16967", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Derby, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-73.4191, 41.40514, -73.4191, 41.40514], "geometry": {"coordinates": [-73.4191, 41.40514], "type": "Point"}, "id": "17082", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Danbury, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-73.41719, 41.55651, -73.41719, 41.55651], "geometry": {"coordinates": [-73.41719, 41.55651], "type": "Point"}, "id": "17197", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "New Milford, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-73.11441, 41.80754, -73.11441, 41.80754], "geometry": {"coordinates": [-73.11441, 41.80754], "type": "Point"}, "id": "17312", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Torrington, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.80993, 41.50601, -72.80993, 41.50601], "geometry": {"coordinates": [-72.80993, 41.50601], "type": "Point"}, "id": "17427", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Wallingford, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.87002, 41.32048, -72.87002, 41.32048], "geometry": {"coordinates": [-72.87002, 41.32048], "type": "Point"}, "id": "17542", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "New Haven, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.92216, 41.66648, -72.92216, 41.66648], "geometry": {"coordinates": [-72.92216, 41.66648], "type": "Point"}, "id": "17657", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Bristol, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.97852, 41.26848, -72.97852, 41.26848], "geometry": {"coordinates": [-72.97852, 41.26848], "type": "Point"}, "id": "17772", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "West Haven, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.71258, 41.679, -72.71258, 41.679], "geometry": {"coordinates": [-72.71258, 41.679], "type": "Point"}, "id": "17887", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Newington, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-73.07436, 41.22166, -73.07436, 41.22166], "geometry": {"coordinates": [-73.07436, 41.22166], "type": "Point"}, "id": "18002", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Milford, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-73.03069, 41.5796, -73.03069, 41.5796], "geometry": {"coordinates": [-73.03069, 41.5796], "type": "Point"}, "id": "18117", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Waterbury, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-74.05197, 41.50293, -74.05197, 41.50293], "geometry": {"coordinates": [-74.05197, 41.50293], "type": "Point"}, "id": "18232", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Newburgh, NY", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.919283, 41.373003, -72.919283, 41.373003], "geometry": {"coordinates": [-72.919283, 41.373003], "type": "Point"}, "id": "18347", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Hamden, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.65139, 41.67679, -72.65139, 41.67679], "geometry": {"coordinates": [-72.65139, 41.67679], "type": "Point"}, "id": "18462", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Rocky Hill, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-71.49851, 42.1508, -71.49851, 42.1508], "geometry": {"coordinates": [-71.49851, 42.1508], "type": "Point"}, "id": "18577", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Milford, MA", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-71.083, 42.40762, -71.083, 42.40762], "geometry": {"coordinates": [-71.083, 42.40762], "type": "Point"}, "id": "18692", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Medford, MA", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.730833, 42.114227, -72.730833, 42.114227], "geometry": {"coordinates": [-72.730833, 42.114227], "type": "Point"}, "id": "18807", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Westfield, MA", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.884812, 41.824377, -72.884812, 41.824377], "geometry": {"coordinates": [-72.884812, 41.824377], "type": "Point"}, "id": "18922", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Canton, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.55282, 41.81391, -72.55282, 41.81391], "geometry": {"coordinates": [-72.55282, 41.81391], "type": "Point"}, "id": "19037", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "South Windsor, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-71.379622, 42.304061, -71.379622, 42.304061], "geometry": {"coordinates": [-71.379622, 42.304061], "type": "Point"}, "id": "19152", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Natick, MA", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-71.20144, 42.15574, -71.20144, 42.15574], "geometry": {"coordinates": [-71.20144, 42.15574], "type": "Point"}, "id": "19267", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "East Walpole, MA", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.827702, 41.276429, -72.827702, 41.276429], "geometry": {"coordinates": [-72.827702, 41.276429], "type": "Point"}, "id": "19382", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Branford, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-70.989382, 41.641265, -70.989382, 41.641265], "geometry": {"coordinates": [-70.989382, 41.641265], "type": "Point"}, "id": "19497", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Dartmouth, MA", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-73.228433, 41.177486, -73.228433, 41.177486], "geometry": {"coordinates": [-73.228433, 41.177486], "type": "Point"}, "id": "19612", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Fairfield, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.81139, 41.55199, -72.81139, 41.55199], "geometry": {"coordinates": [-72.81139, 41.55199], "type": "Point"}, "id": "19727", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Meriden, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.95824, 40.94582, -72.95824, 40.94582], "geometry": {"coordinates": [-72.95824, 40.94582], "type": "Point"}, "id": "19821", "properties": {"Current Price": "2.55 Pet 24-oz. Bag", "Location": "Rocky Point, NY", "Price": "2.55", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#006400"}, "type": "Feature"}, {"bbox": [-73.22712832514, 41.299161112353, -73.22712832514, 41.299161112353], "geometry": {"coordinates": [-73.22712832514, 41.299161112353], "type": "Point"}, "id": "19938", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Monroe, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}, {"bbox": [-72.83896, 41.67304, -72.83896, 41.67304], "geometry": {"coordinates": [-72.83896, 41.67304], "type": "Point"}, "id": "20053", "properties": {"Current Price": "2.79 Per 24-oz. Bag", "Location": "Plainville, CT", "Price": "2.79", "Product": "U.S. Grade #1 Bite-Size Medley Potatoes", "__folium_color": "#b22222"}, "type": "Feature"}], "type": "FeatureCollection"});
+
+        
+    
+    geo_json_752a6a3ecb345129206f78c7f5552c08.bindTooltip(
+    function(layer){
+    let div = L.DomUtil.create('div');
+    
+    let handleObject = feature => {
+        if (feature === null) {
+            return '';
+        } else if (typeof(feature)=='object') {
+            return JSON.stringify(feature);
+        } else {
+            return feature;
+        }
+    }
+    let fields = ["Product", "Current Price", "Location"];
+    let aliases = ["Product", "Current Price", "Location"];
+    let table = '<table>' +
+        String(
+        fields.map(
+        (v,i)=>
+        `<tr>
+            <td>${handleObject(layer.feature.properties[v])}</td>
+        </tr>`).join(''))
+    +'</table>';
+    div.innerHTML=table;
+    
+    return div
+    }
+    ,{
+  "sticky": true,
+  "className": "foliumtooltip",
+});
+                     
+    
+            geo_json_752a6a3ecb345129206f78c7f5552c08.addTo(map_68f3adb56eac34d3c7c5401a4ac1e03f);
+        
+</script>
+</html>
